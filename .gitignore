@@ -1,3 +1,4 @@
 *.xlsx
 __pycache__/
 .venv/
+results/models/*.pt
